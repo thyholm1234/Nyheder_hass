@@ -32,6 +32,10 @@ Hvordan auth håndteres
 Bemærkninger om sikkerhed
 - Credentials gemmes i Home Assistant-konfiguration (brug `secrets:`). Overvej at bruge API-nøgler eller tokens på serversiden i stedet for brugernavne/adgangskoder.
 
+UI-opsætning
+- Integration understøtter nu opsætning via Home Assistants UI (Settings -> Devices & Services -> Add integration -> Nyheder).
+- Ved opsætning i UI gemmes `base_url`, `username` og `password` i en config entry og integrationen aktiveres automatisk.
+
 Services
 - `nyheder.play_latest` (kræver `entity_id`)
   Eksempel (Developer Tools -> Services):

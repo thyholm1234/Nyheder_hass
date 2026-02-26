@@ -218,3 +218,16 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
     hass.http.register_view(NyhederAudioProxy())
 
     return True
+
+
+async def async_setup_entry(hass: HomeAssistant, entry) -> bool:
+    """Set up Nyheder from a config entry."""
+    conf = entry.data
+    # reuse YAML-style setup by passing a minimal config dict
+    return await async_setup(hass, {DOMAIN: conf})
+
+
+async def async_unload_entry(hass: HomeAssistant, entry) -> bool:
+    """Unload config entry (no heavy cleanup implemented)."""
+    # Not fully implemented: this integration currently does not track unloads.
+    return True
