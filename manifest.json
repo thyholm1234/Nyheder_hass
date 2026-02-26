@@ -1,0 +1,11 @@
+{
+  "domain": "nyheder",
+  "name": "Nyheder RSS",
+  "version": "0.1.0",
+  "documentation": "https://example.com",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": [],
+  "iot_class": "cloud_polling",
+  "homeassistant": "2021.12.0"
+}

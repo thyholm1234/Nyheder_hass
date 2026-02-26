@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nyheder integration",
+        "description": "Konfigurer base_url til din Nyheder-app"
+      }
+    }
+  }
+}
